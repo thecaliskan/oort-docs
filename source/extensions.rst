@@ -8,8 +8,8 @@ Bundled extensions
 
 Every OORT image ships with these extensions enabled and verified in CI:
 
-- **PECL** — igbinary, redis, swoole, ssh2
 - **Core** — bcmath, ftp, intl, pcntl, pdo_mysql, pdo_pgsql, zip
+- **Third Party** — igbinary, redis, swoole, ssh2
 
 The tables below list every extension PHP reports as loaded, including runtime dependencies.
 
