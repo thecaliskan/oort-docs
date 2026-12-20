@@ -73,7 +73,7 @@ html_context = {
     'alpine_version': "3.24",
     'no_longer_supported_version': "8.1",
     'supported_versions': [
-        "8.6-rc",
+        "8.6",
         "8.5",
         "8.4",
         "8.3",
@@ -87,7 +87,7 @@ html_context = {
         "linux/s390x",
     ],
     'version_security_supports': {
-        "8.6-rc": "31 Dec 2030",
+        "8.6": "31 Dec 2030",
         "8.5": "31 Dec 2029",
         "8.4": "31 Dec 2028",
         "8.3": "31 Dec 2027",
@@ -99,38 +99,38 @@ html_context = {
         "8.3",
         "8.4",
         "8.5",
-        "8.6-rc",
+        "8.6",
     ],
     'compatibility_prerelease_oort_versions': [
-        "8.6-rc",
+        "8.6",
     ],
     'laravel_compat': [
         {
             'version': '12',
             'php': '^8.2',
-            'oort_versions': ['8.2', '8.3', '8.4', '8.5', '8.6-rc'],
+            'oort_versions': ['8.2', '8.3', '8.4', '8.5', '8.6'],
         },
         {
             'version': '13',
             'php': '^8.3',
-            'oort_versions': ['8.3', '8.4', '8.5', '8.6-rc'],
+            'oort_versions': ['8.3', '8.4', '8.5', '8.6'],
         },
     ],
     'symfony_compat': [
         {
             'version': '7.4',
             'php': '^8.2',
-            'oort_versions': ['8.2', '8.3', '8.4', '8.5', '8.6-rc'],
+            'oort_versions': ['8.2', '8.3', '8.4', '8.5', '8.6'],
         },
         {
             'version': '8.0',
             'php': '^8.4',
-            'oort_versions': ['8.4', '8.5', '8.6-rc'],
+            'oort_versions': ['8.4', '8.5', '8.6'],
         },
         {
             'version': '8.1',
             'php': '^8.4',
-            'oort_versions': ['8.4', '8.5', '8.6-rc'],
+            'oort_versions': ['8.4', '8.5', '8.6'],
         },
     ],
 }
